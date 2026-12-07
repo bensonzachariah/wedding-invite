@@ -10,7 +10,7 @@
   "d1_databses": [
     {
       "binding": "WISHES",
-      "database_name": benson-shareen-wishes",
+      "database_name": "benson-shareen-wishes",
       "database_id": "tbc"
     }
   ]
