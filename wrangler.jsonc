@@ -7,11 +7,27 @@
         "binding": "ASSETS",
         "run_worker_first": ["/api/wishes"]
     },
-  "d1_databses": [
+  "d1_databases": [
     {
       "binding": "WISHES",
       "database_name": "wedding-db",
       "database_id": "70492d75-c766-462f-9d9f-89c5dc55e882"
     }
-  ]
+  ],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "persist": true
+    },
+    "issue_detection": {
+      "enabled": false
+    }
+  }
 }
