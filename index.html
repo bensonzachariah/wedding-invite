@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3e8eb">
+  <meta name="description" content="Join Benson and Shareen for their wedding in Mysore on Monday, 25 January 2027.">
+  <meta property="og:title" content="Benson &amp; Shareen · Wedding Invitation">
+  <meta property="og:description" content="Monday, 25 January 2027 · Mysore">
+  <meta property="og:type" content="website">
+  <title>Benson &amp; Shareen · Wedding Invitation</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/church-front.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="invitation.js" defer></script>
+</head>
+<body>
+  <div class="invitation">
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
+
+    <div class="gate" id="opening" hidden>
+      <div class="gate-scenes" aria-hidden="true">
+        <svg class="gate-art" viewBox="0 0 1024 1536" aria-hidden="true">
+          <defs>
+            <image id="front-illustration" href="assets/church-front.webp" width="1024" height="1536"/>
+            <linearGradient id="church-surround" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop offset=".34" stop-color="#9bbfdf"/>
+              <stop offset=".6" stop-color="#c2c6bc"/>
+              <stop offset=".72" stop-color="#746e62"/>
+            </linearGradient>
+            <pattern id="door-texture" width="1024" height="1536" patternUnits="userSpaceOnUse">
+              <use href="#front-illustration"/>
+            </pattern>
+            <mask id="church-opening" x="-1024" y="-1536" width="3072" height="4608" maskUnits="userSpaceOnUse">
+              <rect x="-1024" y="-1536" width="3072" height="4608" fill="white"/>
+              <rect x="502" y="1093" width="163" height="207" fill="black"/>
+            </mask>
+          </defs>
+          <g class="gate-exterior">
+            <g mask="url(#church-opening)">
+              <rect x="-1024" y="-1536" width="3072" height="4608" fill="url(#church-surround)"/>
+              <use href="#front-illustration"/>
+            </g>
+            <rect class="door-leaf door-left" x="502" y="1093" width="82" height="207" fill="url(#door-texture)"/>
+            <rect class="door-leaf door-right" x="584" y="1093" width="81" height="207" fill="url(#door-texture)"/>
+            <circle class="door-glow" cx="584" cy="1197" r="38" fill="none" stroke="#fff5dc" stroke-width="3"/>
+          </g>
+        </svg>
+        <div class="gate-veil"></div>
+      </div>
+      <div class="gate-border" aria-hidden="true"></div>
+      <div class="gate-title" aria-hidden="true">
+        <p class="eyebrow">You are invited to the wedding of</p>
+        <p class="script gate-names">Benson <em>&amp;</em> Shareen</p>
+      </div>
+      <button class="gate-enter" type="button" aria-label="Tap the church doors to enter Benson and Shareen’s wedding invitation">
+        <span class="gate-action">
+          <span class="gate-pill">Tap the doors to enter</span>
+          <span class="gate-sound" aria-hidden="true">♫ &nbsp; Sound on</span>
+        </span>
+      </button>
+    </div>
+
+    <main id="invitation-content">
+      <header class="hero" id="top">
+        <img class="hero-art" src="assets/couple-at-the-altar.webp" alt="Shareen in a white saree and Benson in a black suit, standing in the center aisle of Mar Thoma Syrian Church" width="1024" height="1536" fetchpriority="high">
+        <div class="hero-caption">
+          <p class="eyebrow">Together with their families</p>
+          <h1 class="script" tabindex="-1">Benson <em>&amp;</em> Shareen</h1>
+          <time class="hero-date" datetime="2027-01-25">25 <span>·</span> 01 <span>·</span> 2027</time>
+          <a class="pill pill-primary scroll-cue" href="#blessing">Scroll to explore <span class="chevron" aria-hidden="true"></span></a>
+        </div>
+      </header>
+
+      <section class="section scripture" id="blessing" aria-label="Scripture blessing">
+        <p class="eyebrow">By the grace of God</p>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <blockquote>“So they are no longer two, but one flesh. Therefore what God has joined together, let no one separate.”</blockquote>
+        <p class="eyebrow verse">Matthew 19:6</p>
+      </section>
+
+      <section class="section couple" aria-labelledby="couple-title">
+        <p class="eyebrow">With the blessings of our parents</p>
+        <h2 class="script" id="couple-title">The Couple</h2>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <div class="couple-card">
+          <div>
+            <h3>Benson Zachariah</h3>
+            <p class="eyebrow kinship">Son of</p>
+            <p>Mr. Zachariah M O<br>&amp; Esther Elizabeth</p>
+          </div>
+          <span class="script couple-amp" aria-hidden="true">&amp;</span>
+          <div>
+            <h3>Shareen Solomon</h3>
+            <p class="eyebrow kinship">Daughter of</p>
+            <p>Mr. Solomon Sullad<br>&amp; Shirly Sullad</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rings" aria-labelledby="rings-title">
+        <p class="eyebrow">Two hearts, one promise</p>
+        <h2 class="script" id="rings-title">Bound in Love</h2>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <img class="framed-image" src="assets/rings.webp" alt="Two wedding rings resting on an ivory ring pillow" width="1254" height="1254" loading="lazy">
+        <blockquote>“I have found the one whom my soul loves.”</blockquote>
+        <p class="eyebrow verse">Song of Songs 3:4</p>
+      </section>
+
+      <section class="section date" aria-labelledby="date-title">
+        <p class="eyebrow">Save the date</p>
+        <h2 class="script" id="date-title">Mark the Day</h2>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <div class="date-card">
+          <time class="date-display" datetime="2027-01-25" aria-label="Monday, 25 January 2027">
+            <span class="eyebrow date-side" aria-hidden="true">Monday</span>
+            <span class="date-day" aria-hidden="true">25</span>
+            <span class="eyebrow date-side" aria-hidden="true">2027</span>
+            <span class="script date-month" aria-hidden="true">January</span>
+          </time>
+          <div class="countdown" aria-label="Countdown to the wedding ceremony" hidden>
+            <div><span data-unit="days"></span><small>Days</small></div>
+            <div><span data-unit="hours"></span><small>Hours</small></div>
+            <div><span data-unit="minutes"></span><small>Mins</small></div>
+            <div><span data-unit="seconds"></span><small>Secs</small></div>
+          </div>
+          <a class="pill pill-outline" href="assets/benson-and-shareen.ics" download>Add to calendar</a>
+        </div>
+      </section>
+
+      <section class="section celebrations" aria-labelledby="celebrations-title">
+        <p class="eyebrow">Join us</p>
+        <h2 class="script" id="celebrations-title">The Celebrations</h2>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <article class="event-card">
+          <p class="eyebrow">The ceremony</p>
+          <span class="event-icon cross" aria-hidden="true"></span>
+          <h3 class="script">Holy Matrimony</h3>
+          <time class="eyebrow event-time" datetime="2027-01-25T16:00:00+05:30">Mon, 25 Jan 2027 <span>·</span> 4 PM</time>
+          <p class="venue-name">Mar Thoma Syrian Church</p>
+          <p class="venue-city">Mysore</p>
+          <a class="pill pill-outline" href="https://maps.app.goo.gl/t6VTMz3kRJkatMTf7" target="_blank" rel="noopener noreferrer" aria-label="Get directions to Mar Thoma Syrian Church">Get directions <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="event-card">
+          <p class="eyebrow">The celebration</p>
+          <span class="event-icon wedding-rings" aria-hidden="true"></span>
+          <h3 class="script">Reception</h3>
+          <time class="eyebrow event-time" datetime="2027-01-25T19:00:00+05:30">Mon, 25 Jan 2027 <span>·</span> 7 PM</time>
+          <p class="venue-name">Luxe by Atmosphere</p>
+          <a class="pill pill-outline" href="https://maps.app.goo.gl/dergyuaqdBbY98Ju8" target="_blank" rel="noopener noreferrer" aria-label="Get directions to Luxe by Atmosphere">Get directions <span aria-hidden="true">↗</span></a>
+        </article>
+      </section>
+
+      <section class="section guestbook" aria-labelledby="guestbook-title">
+        <p class="eyebrow">Leave a note for the couple</p>
+        <h2 class="script" id="guestbook-title">Send Your Blessings</h2>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <form class="wish-form" hidden>
+          <label for="guest-name">Your name</label>
+          <input id="guest-name" name="name" autocomplete="name" maxlength="60" required>
+          <label for="guest-message">Your wish or blessing</label>
+          <textarea id="guest-message" name="message" maxlength="400" rows="4" required></textarea>
+          <p class="character-count" aria-hidden="true">0 / 400</p>
+          <button class="pill pill-primary" type="submit">Send my blessing</button>
+          <p class="wish-status" role="status"></p>
+        </form>
+        <noscript><p>Enable JavaScript to add a note to the guestbook.</p></noscript>
+        <h3 class="script wish-title">Wishes &amp; Blessings</h3>
+        <p class="wish-empty">Be the first to leave a blessing.</p>
+        <ul class="wish-list"></ul>
+        <button class="pill pill-outline show-wishes" type="button" hidden>Show more wishes</button>
+      </section>
+
+      <footer class="section footer">
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <p class="eyebrow">With love</p>
+        <p class="script footer-names">Benson <em>&amp;</em> Shareen</p>
+        <p>We can’t wait to celebrate with you.</p>
+        <button class="pill pill-outline replay" type="button" hidden>Replay the opening</button>
+      </footer>
+    </main>
+
+    <button class="music-toggle" type="button" aria-label="Mute music" title="Mute music" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9h4l5-4v14l-5-4H3z" />
+        <path class="sound-waves" d="M15 9a4.25 4.25 0 0 1 0 6m3-9a8.5 8.5 0 0 1 0 12" />
+        <path class="mute-mark" d="m16 10 5 5m0-5-5 5" />
+      </svg>
+    </button>
+    <audio class="soundtrack" src="assets/wedding-music.mp3" loop preload="metadata"></audio>
+  </div>
+</body>
+</html>
