@@ -88,7 +88,7 @@ replay.addEventListener('click', () => {
 });
 musicToggle.addEventListener('click', () => {
   setMusicMuted(!music.muted);
-  if (!music.muted && music.paused) playMusic();
+  if (!music.muted && music.paused && !music.ended) playMusic();
 });
 replay.hidden = false;
 
